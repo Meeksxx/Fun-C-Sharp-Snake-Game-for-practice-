@@ -1,0 +1,14 @@
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\bin\Debug\net10.0\Snake Game.exe
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\bin\Debug\net10.0\Snake Game.deps.json
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\bin\Debug\net10.0\Snake Game.runtimeconfig.json
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\bin\Debug\net10.0\Snake Game.dll
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\bin\Debug\net10.0\Snake Game.pdb
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\obj\Debug\net10.0\Snake Game.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\obj\Debug\net10.0\Snake Game.AssemblyInfoInputs.cache
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\obj\Debug\net10.0\Snake Game.AssemblyInfo.cs
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\obj\Debug\net10.0\Snake Game.csproj.CoreCompileInputs.cache
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\obj\Debug\net10.0\Snake Game.dll
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\obj\Debug\net10.0\refint\Snake Game.dll
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\obj\Debug\net10.0\Snake Game.pdb
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\obj\Debug\net10.0\Snake Game.genruntimeconfig.cache
+C:\Users\zacme\Dev\Interview Prep Tinker\Snake Game\obj\Debug\net10.0\ref\Snake Game.dll
